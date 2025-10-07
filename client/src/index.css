@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Base tweaks */
+html, body, #root {
+  height: 100%;
+}
+
+/* Smooth theme transitions */
+.theme-transition {
+  transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease;
+}
